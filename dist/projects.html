@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>我的项目 · CMF 工作台</title>
+<link rel="stylesheet" href="./workflow.css">
+<link rel="stylesheet" href="./studio-ui.css">
+<link rel="stylesheet" href="./home.css">
+<script defer src="./projects.js"></script>
+</head>
+<body class="project-page">
+<header class="project-header"><span class="project-mark" aria-hidden="true">C</span> CMF 工作台<a class="home-projects" href="./home.html">返回首页</a></header>
+<main class="project-container">
+  <div class="project-heading">
+    <div><h1>我的项目</h1><p>从产品渲染图制作 CMF 工艺标注与规格书。项目自动保存在当前浏览器。</p></div>
+    <a class="work-primary" id="new-project" href="./?doc=new">新建项目</a>
+  </div>
+  <p id="project-status" role="status">正在读取项目…</p>
+  <div id="project-list" class="project-list"></div>
+</main>
+</body>
+</html>
